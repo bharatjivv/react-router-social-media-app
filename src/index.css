@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.wrapper {
+  width: 98vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background-color: #F05A22;
+  color: white;
+  padding: 16px;
+  font-size: 24px;
+  font-weight: bold;
+  width: 97vw;
+}
+
+.posts-container {
+  padding: 45px;
+  padding-top: 10px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: block;
+  width: 98%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.search-bar:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(240, 90, 34, 0.5);
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 35px;
+}
+
+.post-card {
+  background-color: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 4px 8px 8px rgba(0,0,0,0.1);
+}
+
+.post-card img {
+  width: 100%;
+  max-width: 471px;
+  height: auto;
+  max-height: 279px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.post-card h3 {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.post-card a {
+  color: #F05A22;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.read-more-text {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.detail-page {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 40px auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.detail-page img {
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.detail-image {
+  border-radius: 16px;
+}
+
+.detail-content {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  padding: 5px 25px;
+  border: none;
+  background-color: #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.tab-buttons button.active {
+  background-color: #F05A22;
+  color: white;
+}
+
+.tab-buttons button:hover {
+  background-color: #F05A22;
+  color: white;
+}
+
+.tab-content {
+  background-color: #f9f9f9;
+  padding: 16px;
+  border-radius: 8px;
+}
